@@ -7,8 +7,8 @@
     "version": "26.3",
     "jarName": "shinyvisuals-26.3.jar",
     "downloadUrl": "https://shinyvisuals.github.io/downloads/shinyvisuals-26.3.jar",
-    "sizeBytes": 82358745,
-    "sha256": "695d6c486b6898fb03020096fe8ad615ea50f142fbc2bc56a29c4047d580323d",
+    "sizeBytes": 82364992,
+    "sha256": "40b43967873c31c94cab4c4d2b8667c5c9e0c77b96f6ef2a044855c76993f1cd",
     "fabricApi": {
       "jarName": "fabric-api-0.165.0+26.3.jar",
       "downloadUrl": "https://shinyvisuals.github.io/downloads/fabric-api-0.165.0+26.3.jar"
@@ -19,6 +19,7 @@
     "downloadUrl": "https://shinyvisuals.github.io/downloads/ShinyVisualsLoader-Setup.exe"
   },
   "changelog": [
+    "Сетка (grid) и удобное выравнивание элементов HUD с привязкой при перемещении",
     "Мгновенное автоматическое обновление мода у игроков без необходимости ручных действий",
     "Полное исправление системы косметики: отображение плащей, анимированных текстур, крыльев, шляп и питомцев",
     "Интерактивный 360° предпросмотр персонажа в меню косметики с вращением мышью",
