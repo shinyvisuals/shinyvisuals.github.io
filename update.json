@@ -7,8 +7,8 @@
     "version": "4.0",
     "jarName": "shinyvisuals-26.3.jar",
     "downloadUrl": "https://shinyvisuals.github.io/downloads/shinyvisuals-26.3.jar",
-    "sizeBytes": 86267461,
-    "sha256": "2021f1743f758a450a0e589f115e3f74cd18a1465aa5b72cc4b74edc2f9fe883",
+    "sizeBytes": 86262898,
+    "sha256": "8a77b6df5a918b04b923a2ff5aadfe9e3d135527633ac840b1c80b7a421d5990",
     "fabricApi": {
       "jarName": "fabric-api-0.165.0+26.3.jar",
       "downloadUrl": "https://shinyvisuals.github.io/downloads/fabric-api-0.165.0+26.3.jar"
