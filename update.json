@@ -1,6 +1,6 @@
 {
-  "version": "4.0",
-  "releaseDate": "2026-12-19",
+  "version": "4.1",
+  "releaseDate": "2026-12-26",
   "channel": "release",
   "minecraft": "26.3",
   "client": {
@@ -14,11 +14,34 @@
       "downloadUrl": "https://shinyvisuals.github.io/downloads/fabric-api-0.165.0+26.3.jar"
     }
   },
+  "betaClient": {
+    "version": "4.0-beta",
+    "channel": "beta",
+    "minecraft": "26.4",
+    "fabricLoader": "0.20.1",
+    "jarName": "shinyvisuals-26.4.jar",
+    "downloadUrl": "https://shinyvisuals.github.io/downloads/shinyvisuals-26.4.jar",
+    "sizeBytes": 87564064,
+    "sha256": "01addd56357f0e986c087d2910177e934a8dc21373d6aa33ba4304199ba5381d",
+    "fabricApi": {
+      "jarName": "fabric-api-0.169.4+26.4.jar",
+      "downloadUrl": "https://shinyvisuals.github.io/downloads/fabric-api-0.169.4+26.4.jar",
+      "sizeBytes": 1839181
+    }
+  },
   "launcher": {
-    "version": "4.0",
+    "version": "4.1",
     "downloadUrl": "https://shinyvisuals.github.io/downloads/ShinyVisualsLoader-Setup.exe"
   },
   "changelog": [
+    "[NEW] Выпуск публичной версии ShinyVisuals 26.4 Beta (Fabric 0.20.1, требуется Java 25) прямо в лаунчере рядом с 26.3",
+    "[NEW] Discord RPC перенесён в лаунчер — статус показывается сразу при открытии лаунчера и переключается в In Game при запуске игры",
+    "[NEW] Усилена защита клиента 26.4: runtime-контроль целостности .text секции, проверка JavaVM/JNIEnv vtable, расширенный анти-дамп, минификация GLSL-шейдеров и очистка буферов в RAM",
+    "[IMPROVED] Аккуратная структура папок C:\\ShinyVisuals\\ (instances\\shiny 26.3, instances\\shiny 26.4, data, runtime, assets, libraries)",
+    "[FIX] Исправлен рендер карт TargetESP (убран scramble квадов, ровные концентрические рамки и скруглённая рубашка)",
+    "[FIX] Закруглены трек и заполнение слайдеров в ClickGUI",
+    "[FIX] Убрано дублирующееся кастомное превью мешка (оставлен чистый ванильный тултип)",
+    "[FIX] Исправлены клики и перетаскивание ползунков в ClickGUI на 26.4",
     "[NEW] Выпуск ShinyVisuals 4.0 для Minecraft 26.3 (Fabric)",
     "[NEW] Добавлена настройка масштаба всех элементов HUD и плашка изменения размера по ПКМ в редакторе HUD",
     "[NEW] Добавлена сетка и привязка (snapping) при перемещении элементов HUD с оптимизированной отрисовкой",
@@ -44,5 +67,5 @@
     "[FIX] Исправлены динамический разрыв прицела (Crosshair Dynamic Gap), отмена ванильных хитбоксов, числа Swing/List и регистр логотипа в ClickGUI и Watermark",
     "[FIX] Исправлен вылет при клике мышью (NoClassDefFoundError: InputKeys) и поправлено перетаскивание изображений в слайдере сравнения на сайте"
   ],
-  "motd": "Добро пожаловать в ShinyVisuals 4.0!"
+  "motd": "Доступна публичная версия ShinyVisuals 26.4 Beta! Переключи версию в лаунчере."
 }
